@@ -7,7 +7,9 @@
 	"bairro":"Centro",
 	"servico":"Dentista",
 	"telefone":"(22) 98809-0060",
-	"hora":""
+	"hora":"",
+	"lat":"-22.2813949",
+	"lon":"-42.5220896"
 },
 	{
 	"foto":"https://raw.githubusercontent.com/Jorge-LSO/app/refs/heads/main/694129688-d3fcde3b-fb4d-459a-a01e-4d3532d8c042.jpg",
@@ -18,7 +20,9 @@
 	"bairro":"Centro",
 	"servico":"Dentista",
 	"telefone":"(22) 98806-1829",
-	"hora":""
+	"hora":"",
+	"lat":"-22.2813949",
+	"lon":"-42.5220896"
 },{
 	"foto":"",
 	"nome":"Paulinho Barbeiro",
@@ -28,6 +32,8 @@
 	"bairro":"Conselheiro Paulino",
 	"servico":"Barbeiro",
 	"telefone":"",
-	"hora":""
+	"hora":"",
+	"lat":"-22.2269351",
+	"lon":"-42.5220896"
 	}
 ]
