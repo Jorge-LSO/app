@@ -19,7 +19,7 @@
 	"servico":"Dentista",
 	"telefone":"(22) 98806-1829",
 	"hora":""
-},
+},{
 	"foto":"",
 	"nome":"Paulinho Barbeiro",
 	"endereco":"Tv. Francisco Fernandes Barradas, 84",
@@ -29,4 +29,5 @@
 	"servico":"Barbeiro",
 	"telefone":"",
 	"hora":""
+	}
 ]
