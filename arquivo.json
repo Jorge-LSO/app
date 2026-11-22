@@ -19,5 +19,14 @@
 	"servico":"Dentista",
 	"telefone":"(22) 98806-1829",
 	"hora":""
-}
+},
+	"foto":"",
+	"nome":"Paulinho Barbeiro",
+	"endereco":"Tv. Francisco Fernandes Barradas, 84",
+	"mapa":"https://www.google.com/maps/place/Tv.+Francisco+Fernandes+Barradas,+84+-+Conselheiro+Paulino,+Nova+Friburgo+-+RJ,+28635-525/@-22.2269339,-42.5227333,19z/data=!3m1!4b1!4m6!3m5!1s0x97f50f5b43644d:0x3ebb27f2432ac32a!8m2!3d-22.2269351!4d-42.5220896!16s%2Fg%2F11hzxrr277?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+	"site":"https://friburgoapp.blogspot.com/2026/10/local-sem-site.html",
+	"bairro":"Conselheiro Paulino",
+	"servico":"Barbeiro",
+	"telefone":"",
+	"hora":""
 ]
