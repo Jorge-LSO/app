@@ -28,12 +28,24 @@
 	"nome":"Paulinho Barbeiro",
 	"endereco":"Tv. Francisco Fernandes Barradas, 84",
 	"mapa":"https://www.google.com/maps/place/Tv.+Francisco+Fernandes+Barradas,+84+-+Conselheiro+Paulino,+Nova+Friburgo+-+RJ,+28635-525/@-22.2269339,-42.5227333,19z/data=!3m1!4b1!4m6!3m5!1s0x97f50f5b43644d:0x3ebb27f2432ac32a!8m2!3d-22.2269351!4d-42.5220896!16s%2Fg%2F11hzxrr277?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
-	"site":"https://friburgoapp.blogspot.com/2026/10/local-sem-site.html",
+	"site":"#",
 	"bairro":"Conselheiro Paulino",
 	"servico":"Barbeiro",
 	"telefone":"",
 	"hora":"",
 	"lat":"-22.2269351",
 	"lon":"-42.5220896"
+	},{
+	"foto":"https://raw.githubusercontent.com/Jorge-LSO/app/refs/heads/main/717114778-2d87907d-ae6d-4d95-b653-db6eac4acadf.jpg",
+	"nome":"Mercado do Serginho",
+	"endereco":"R. Cap. Bento José Veloso",
+	"mapa":"https://www.google.com/maps/place/Mini+Mercado+Ansergi/@-22.1895794,-42.516876,18z/data=!4m6!3m5!1s0x97f5d3f82b4985:0x84e0cba302ba6461!8m2!3d-22.1897378!4d-42.5159963!16s%2Fg%2F11b827sl73?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+	"site":"#",
+	"bairro":"Riograndina",
+	"servico":"Mercado",
+	"telefone":"",
+	"hora":"seg-sab: 06:00 a 21:00; Dom: 06:00 a 14:00",
+	"lat":"-22.1895794",
+	"lon":"-42.516876"
 	}
 ]
