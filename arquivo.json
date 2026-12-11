@@ -47,5 +47,17 @@
 	"hora":"seg-sab: 06:00 a 21:00; Dom: 06:00 a 14:00",
 	"lat":"-22.1895794",
 	"lon":"-42.516876"
-	}
+	},{
+    "foto": "https://raw.githubusercontent.com/Jorge-LSO/app/refs/heads/main/20261209_064206.jpg",
+    "titulo": "Padaria Santa Marta",
+    "endereco": "R. Cap. Bento José Veloso, 2",
+    "mapa": "https://www.google.com/maps/place/Santa+Marta+Padaria+%26+Confeitaria/@-22.1961376,-42.5131932,19.24z/data=!4m6!3m5!1s0x97f5cd5af7348b:0x7e6acf434f1b4939!8m2!3d-22.1959421!4d-42.5124949!16s%2Fg%2F11c3n1pm4n?entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D",
+    "site": "",
+    "bairro": "Riograndina",
+    "servico": "padaria",
+	"telefone":"02225401876",
+	"hora":"seg-sab: 06:00 a 21:00",
+	"lat":"-22.1961376",
+	"lon":"-42.5131932"
+}
 ]
